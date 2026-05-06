@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Najla Hafizah</title>
+
+    <!-- Hubungkan ke CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+<h1>Maafin Gua Ya </h1>
+
+<p>
+Gua tahu Gua salah...<br>
+Gua gak bermaksud nyakitin lu.<br><br>
+
+Gua bener-bener minta maaf dari hati yang paling dalam.<br>
+Gua gk akan ulangin lagi bercandanya.
+</p>
+
+<a href="try.html" class="tekan">Klik Kalau Penasaran</a>
+</div>
+
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+
+// Animasi bunga jatuh
+function createFlower() {
+    const flower = document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerHTML = "🌸";
+
+    flower.style.left = Math.random() * 100 + "vw";
+    flower.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+    document.body.appendChild(flower);
+
+    setTimeout(() => {
+        flower.remove();
+    }, 5000);
+}
+
+setInterval(createFlower, 300);
+</script>
+
+</body>
+</html>

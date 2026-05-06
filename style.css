@@ -1,0 +1,111 @@
+html, body{
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    /* Background diperbaiki agar tidak nge-zoom parah */
+    background: linear-gradient(rgba(255, 192, 203, 0.5), rgba(255, 228, 225, 0.5)), url('Tidagor.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    overflow-x: hidden;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.container {
+    /* Background container dibuat lebih solid agar tulisan terbaca */
+    background-color: transparent;
+    /* Efek kaca kekinian */
+    border-radius: 30px;
+    margin: 20px;
+    width: 90%;
+    max-width: 500px;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    /* Biar lebih timbul */
+}
+
+.tekan {
+    text-decoration: none;
+    background-color: #d6336c;
+    padding: 15px 30px;
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 1.1em;
+    color: white;
+    border-radius: 50px;
+    /* Lebih oval biar estetik */
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+h1 {
+    margin-top: 0;
+    /* Dihapus margin atasnya karena sudah pakai flex di body */
+    font-size: 2.2em;
+    color: #d6336c;
+    animation: fadeIn 2s ease-in-out;
+}
+
+p {
+    font-size: 1.1em;
+    color: #333;
+    padding: 10px;
+    animation: fadeIn 3s ease-in-out;
+    line-height: 1.6;
+}
+
+/* --- RESPONSIVE UNTUK HP --- */
+@media (max-width: 767px) {
+    h1 {
+        font-size: 1.8em;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    .container {
+        padding: 30px 15px;
+    }
+
+}
+
+/* Sisa animasi bunga tetap sama */
+.flower {
+    position: fixed;
+    top: -50px;
+    font-size: 24px;
+    animation: fall linear infinite;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
